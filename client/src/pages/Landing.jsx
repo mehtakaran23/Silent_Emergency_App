@@ -48,6 +48,10 @@ const Landing = () => {
         <div className="feature-card"><div className="feature-icon">⌖</div><h3>Live location</h3><p>Share valid GPS coordinates while an alert is active.</p></div>
         <div className="feature-card"><div className="feature-icon">↗</div><h3>Trusted contacts</h3><p>Keep important people organized and informed through secure email alerts.</p></div>
       </div>
+      <footer className="landing-footer">
+        <span>Silent Emergency App</span>
+        <Link to="/privacy">Privacy Policy</Link>
+      </footer>
     </div>
   );
 };

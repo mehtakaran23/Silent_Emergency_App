@@ -13,6 +13,7 @@ import EmergencyContacts from "./pages/EmergencyContacts";
 import SOS from "./pages/SOS";
 import AlertHistory from "./pages/AlertHistory";
 import ContactResponse from "./pages/ContactResponse";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
 
 function HomeRoute() {
   const { isAuthenticated, loading } = useAuth();
@@ -32,6 +33,7 @@ function App() {
             <Route path="/login" element={<Login />} />
             <Route path="/register" element={<Register />} />
             <Route path="/respond/:token" element={<ContactResponse />} />
+            <Route path="/privacy" element={<PrivacyPolicy />} />
 
             {/* Protected Routes */}
             <Route

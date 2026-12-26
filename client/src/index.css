@@ -104,6 +104,14 @@ a:hover { color: #8ac9f5; }
 .signal-card { display: flex; align-items: center; gap: 15px; margin: 24px 0; padding: 18px; border: 1px solid rgba(239,75,95,.28); border-radius: 13px; background: rgba(239,75,95,.08); }
 .signal-icon { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 12px; background: var(--primary-red); font-weight: 700; }
 .landing-features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 30px; }
+.landing-footer { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: 32px; padding: 20px 2px; border-top: 1px solid var(--border-color); color: var(--text-muted); font-size: 13px; }
+.privacy-page { max-width: 860px; margin: 0 auto; }
+.privacy-content { padding: 30px; border: 1px solid var(--border-color); border-radius: var(--radius); background: var(--card-bg); box-shadow: var(--shadow-soft); }
+.privacy-content section + section { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--border-color); }
+.privacy-content h2 { margin-bottom: 10px; font-size: 19px; }
+.privacy-content p { line-height: 1.75; }
+.privacy-content p + p { margin-top: 10px; }
+.privacy-intro { margin-bottom: 26px; font-size: 16px; }
 .feature-card { padding: 22px; border: 1px solid var(--border-color); border-radius: 13px; background: rgba(18,33,51,.65); }
 .feature-icon { color: var(--accent-blue); font-size: 22px; margin-bottom: 16px; }
 .feature-card h3 { font-size: 17px; margin-bottom: 8px; }
@@ -193,6 +201,8 @@ a:hover { color: #8ac9f5; }
   .landing-copy h1 { font-size: 40px; }
   .landing-copy > p { font-size: 16px; }
   .landing-features { grid-template-columns: 1fr; }
+  .landing-footer { align-items: flex-start; flex-direction: column; }
+  .privacy-content { padding: 21px; }
   .auth-card, .sos-trigger-card { padding: 22px; }
   .alert-meta { grid-template-columns: 1fr; }
 }
