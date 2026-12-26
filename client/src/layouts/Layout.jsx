@@ -17,7 +17,7 @@ const Layout = ({ children }) => {
         <nav className="nav-container" aria-label="Primary navigation">
           <Link to="/" className="brand-logo">
             <span className="brand-mark">SOS</span>
-            <span>Silent SOS</span>
+            <span>Silent Emergency App</span>
           </Link>
           <ul className="nav-links">
             {isAuthenticated ? (
